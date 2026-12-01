@@ -18,21 +18,21 @@ rootAttributes:
   i18nresname: views
 members:
 - path: forms/collectingevent/collectingevent/managed/collection/invertebrate/nhm-krepsdyr/nhm-krepsdyr-standard.xml
-  sha256: sha256:4e5b261def94f20c49112cce9db47ef589e8b017198070940dac43ad47a7d454
+  sha256: sha256:f6bb110e41e4be0b3264242a8578fa14575c15ed70c537d4419edff350cd2742
 - path: forms/collectingevent/collectingeventsub/managed/collection/invertebrate/nhm-krepsdyr/nhm-krepsdyr-standard.xml
-  sha256: sha256:f089b46a8d7b98ee3d52ab26806fbe509b567a4f0012c6befac66d4d8d31ccd8
+  sha256: sha256:a7775f80a669f5c79ff9e2fa1f08861e93848103cfc2b50c9bad325f0beb4cdc
 - path: forms/collectionobject/collection-object/managed/collection/invertebrate/nhm-krepsdyr/nhm-krepsdyr-standard.xml
-  sha256: sha256:93132f3bd289af6a3c8b3b10f6a8e7d3185425446b840b926794dcd641c9875b
+  sha256: sha256:6d103af34b4d08d6e569a8f96389c75b58b2feb2af1abb9d53ab2da47aa77546
 - path: forms/determination/determination/managed/collection/invertebrate/nhm-krepsdyr/nhm-krepsdyr-standard.xml
-  sha256: sha256:c2a233127241ce97522c78e581787ac098d3755d8f6c7679b9039e8ee0e11d5b
+  sha256: sha256:4d41f73c269511c3d15d089fe706a1f30f5f123fcf24e9dbcadf5bbde50c7f60
 - path: forms/collectionobjectattribute/invertzooattributes/managed/collection/invertebrate/nhm-krepsdyr/nhm-krepsdyr-standard.xml
-  sha256: sha256:bbdcbffd9b72dc11e3ae28207228f26ee3970c16578f4ad677b8431d4caf6ba2
+  sha256: sha256:503b914c93904599056d4b779aaa7bf50b2c17116808749bbb4857640904fb78
 - path: forms/locality/locality/managed/collection/invertebrate/nhm-krepsdyr/nhm-krepsdyr-standard.xml
-  sha256: sha256:d44cb10634a117e706e8f7032a910dc95ffb64ec0e92409a8a93a285dd4f3dd1
+  sha256: sha256:65d68eec22dec71c5b88b35540b6750452b74ae6f721250321862d09f52d62c5
 - path: forms/localitydetail/localitydetail/managed/collection/invertebrate/nhm-krepsdyr/nhm-krepsdyr-standard.xml
-  sha256: sha256:776cb1a841e171ae5662ace0611adb2625dd86f1d812f0e6e5cc604ba5621047
+  sha256: sha256:5bfb8a80b8a3acc9d42fe7ce1f876598ed32136ba54ac3cb575827c54763845e
 - path: forms/preparation/preparation/managed/collection/invertebrate/nhm-krepsdyr/nhm-krepsdyr-standard.xml
-  sha256: sha256:2fdef5b392554cad21f8f5bf539c32b013dc69bd3376a784078aef1dddd70de2
+  sha256: sha256:070f61136dd5163adeac9e20a25c16b1a410153ac1ce2b1cdac4f044542c6f60
 order:
   views:
   - CollectingEvent
@@ -59,4 +59,4 @@ support: {}
 knownIssues:
   unresolvedViewdefs: []
 deletions: []
-canonicalSha256: sha256:9f43b6599a25727669a89d12bc2fd133d85dbc6bcee683fe985bbaee429fcebb
+canonicalSha256: sha256:d97fd7a010ae431fd61f62df05d62505b7672b9fb453ad4c8a43dee35a004b42

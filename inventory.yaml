@@ -4976,6 +4976,16 @@ resources:
     collection: nhm-krepsdyr
     username: ivanpr
   reason: personal resources disabled by workspace policy
+- uid: resource-excluded:529a08f61b0fef64
+  kind: AppResource
+  source: managed
+  status: excluded
+  scope:
+    level: personal
+    discipline: insect
+    collection: nhmo-ent
+    username: ivanpr
+  reason: personal resources disabled by workspace policy
 - uid: resource-excluded:55f713fed64cca27
   kind: AppResource
   source: managed
@@ -5116,6 +5126,16 @@ resources:
     collection: bg-g
     username: gunnhilm
   reason: personal resources disabled by workspace policy
+- uid: resource-excluded:a31c2ecceebc05af
+  kind: AppResource
+  source: managed
+  status: excluded
+  scope:
+    level: personal
+    discipline: insect
+    collection: nhmo-ent
+    username: eirikri
+  reason: personal resources disabled by workspace policy
 - uid: resource-excluded:abff94b968471fb2
   kind: AppResource
   source: managed
@@ -5125,6 +5145,16 @@ resources:
     discipline: bird
     collection: ntnu-birds
     username: ivanpr
+  reason: personal resources disabled by workspace policy
+- uid: resource-excluded:ac6a59641b9a54f6
+  kind: AppResource
+  source: managed
+  status: excluded
+  scope:
+    level: personal
+    discipline: invertpaleo
+    collection: nhm-paleontologi
+    username: eirikri
   reason: personal resources disabled by workspace policy
 - uid: resource-excluded:b476c52babdc34d8
   kind: AppResource
@@ -5339,6 +5369,15 @@ resources:
     level: discipline-type
     disciplineType: geology
   path: resources/dataentrytaskinit/vendor/discipline-type/geology/resource.yaml
+- uid: resource:76f4e748ed7f5602
+  kind: AppResource
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: invertpaleo
+    collection: nhm-paleontologi
+  path: resources/dataobjformatters/managed/collection/invertpaleo/nhm-paleontologi/resource.yaml
 - uid: resource:8300c712fa1b3543
   kind: AppResource
   source: managed

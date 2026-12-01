@@ -48,7 +48,9 @@
         </row>
         <row>
           <cell type="label" label="Water Body:" labelfor="wb" />
-          <cell type="field" id="wb" name="text11" uitype="text" colspan="14" />
+          <cell type="field" id="wb" name="text11" uitype="text" colspan="9" />
+          <cell type="label" label="Donor Date:" labelfor="dd1" />
+          <cell type="field" id="dd1" name="date1" uitype="formattedtext" uifieldformatter="Date" colspan="3" />
         </row>
         <row>
           <cell type="label" label="Remarks:" labelfor="22" />

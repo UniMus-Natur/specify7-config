@@ -61,6 +61,14 @@
           <cell type="field" id="14" name="altCatalogNumber" uitype="text" />
         </row>
         <row>
+          <cell type="label" label="Duplicates" labelfor="dups" />
+          <cell type="field" id="dups" name="numberOfDuplicates" uitype="text" />
+          <cell type="label" label="Full owner" labelfor="ownf" />
+          <cell type="field" id="ownf" name="collectionObjectAttribute.text3" uitype="text" />
+          <cell type="label" label="Individuals (attribute)" labelfor="indattr" />
+          <cell type="field" id="indattr" name="collectionObjectAttribute.integer1" uitype="text" />
+        </row>
+        <row>
           <cell type="separator" label="Taxon" colspan="12" />
         </row>
         <row>

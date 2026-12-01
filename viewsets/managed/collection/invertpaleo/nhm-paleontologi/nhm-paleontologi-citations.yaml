@@ -6,7 +6,7 @@ metadata:
   source: managed
   remoteName: NHM Paleontologi views
   filename: null
-  description: NHM Paleontologi views updated 2026-11-23T15:14:05.979896+00:00
+  description: NHM Paleontologi views updated 2026-12-01T14:17:23.627837+00:00
   remoteMetadata: null
   level: 0
 scope:
@@ -20,17 +20,17 @@ members:
 - path: forms/collectionobject/collection-object/managed/collection/invertpaleo/nhm-paleontologi/nhm-paleontologi-citations.xml
   sha256: sha256:58cb7fd7d60ecbd73595b7d39d8430d06002292ded184e2055fcc10cb8835443
 - path: forms/collectionobjectcitation/collectionobjectcitation/managed/collection/invertpaleo/nhm-paleontologi/nhm-paleontologi-citations.xml
-  sha256: sha256:7c0f60c3ca31ce37c8ac85fc567b182cebc4a9899ed352f77db3af0c7227c52d
+  sha256: sha256:cf6e0e1f7217ed42d23200f6b9fcca4f7f6f7e68333d2ad63dcf21c52d6c5d6a
 - path: forms/collectingevent/collectingeventsub/managed/collection/invertpaleo/nhm-paleontologi/nhm-paleontologi-citations.xml
   sha256: sha256:71b43227e2a8610fbed03e0d374a34efea320c727e813827ae2bc9670e76d022
 - path: forms/determination/determination/managed/collection/invertpaleo/nhm-paleontologi/nhm-paleontologi-citations.xml
-  sha256: sha256:096d0ad0ba70eb689c438a157aaf44fb0819f38dc50dd842172aa8d86777c1f9
+  sha256: sha256:9fa43f74f00dc99ad8639718c88d28cb59cac7db81534385eee0527330194ffb
 - path: forms/determinationcitation/determinationcitation/managed/collection/invertpaleo/nhm-paleontologi/nhm-paleontologi-citations.xml
-  sha256: sha256:9ca2d9e70076e9131053b64509ef95be4140a144ebfd58a0852a17598d9d9fd4
+  sha256: sha256:adf980aef396701815d8421d5ad288555fb35e31d6b1e6ef9307aa5807af746c
 - path: forms/referencework/referencework/managed/collection/invertpaleo/nhm-paleontologi/nhm-paleontologi-citations.xml
-  sha256: sha256:4241650b366cd035eca98376a059e4dec8f02f35d9a368eef12c28bb8b07203d
+  sha256: sha256:4c80aaebdca745206aaf28042ddc47ba1a2e802f117808e665af72db430e3af2
 - path: forms/paleocontext/paleocontext/managed/collection/invertpaleo/nhm-paleontologi/nhm-paleontologi-citations.xml
-  sha256: sha256:b4ee242737d8651fc4aacd77d1821c17ba80c29af023e4a27e1c1602b8d65b8e
+  sha256: sha256:c486345b5674d9519c29033a8acaf8f15c806096465cd54d064f52fe9758af6d
 - path: forms/locality/locality/managed/collection/invertpaleo/nhm-paleontologi/nhm-paleontologi-citations.xml
   sha256: sha256:4f687d72d8d722e7a095f764623484170f1390af3776c1316a9abb73a6915c39
 order:
@@ -59,4 +59,4 @@ support: {}
 knownIssues:
   unresolvedViewdefs: []
 deletions: []
-canonicalSha256: sha256:5fdc24e52091450b3ec6b35bf71ce0c4dc2c31189731a57f5ca31f5efbfa2c59
+canonicalSha256: sha256:69b13c07e76751660d2290d6c9c4ccbbfea9bfbe96862513815a88b2b81ef5b5

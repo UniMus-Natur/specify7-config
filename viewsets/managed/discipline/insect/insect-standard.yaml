@@ -21,7 +21,7 @@ members:
 - path: forms/collectingevent/collectingevent/managed/discipline/insect/insect-standard.xml
   sha256: sha256:2033ed6b63865e99e8d261bd3c56d252c267edfe9fd1aaf0123f93f379adcf0a
 - path: forms/collectingevent/collectingeventsub/managed/discipline/insect/insect-standard.xml
-  sha256: sha256:1669b5e01b6f9a0b8610f449d52a51a01f4e6da3f3f8a3362ec7c4e4f5eeb925
+  sha256: sha256:9ae7a2ee3d01cb6ab04c643b2b4912ed2f68bf68b0f760c13755ba56ac55f0f7
 - path: forms/collectionobject/collection-object/managed/discipline/insect/insect-standard.xml
   sha256: sha256:923b81bac0e797634f3dd14a08b127f4e8c801a6346082f76e1c1c2a7345ab25
 - path: forms/collectionobject/collectionobjectsub/managed/discipline/insect/insect-standard.xml
@@ -982,4 +982,4 @@ knownIssues:
   - CollectionObjectAttachment Table
   - Component Grid
 deletions: []
-canonicalSha256: sha256:a6a04c9056c466682b8a942bbba3dc4b79302d00bea7d341fa872497e7417ce4
+canonicalSha256: sha256:09c0917dd28fdb36d8dd96544f34321337176d60624eaf55935a68bb93b90d6b

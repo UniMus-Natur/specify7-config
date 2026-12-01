@@ -90,6 +90,10 @@
           <cell type="field" id="reg" name="text4" uitype="text" />
         </row>
         <row>
+          <cell type="label" label="EIS text" labelfor="eist" />
+          <cell type="field" id="eist" name="text5" uitype="text" colspan="3" />
+        </row>
+        <row>
           <cell type="label" label="Sample" labelfor="smp" />
           <cell type="field" id="smp" name="text3" uitype="text" colspan="3" />
           <cell type="label" label="Ship" labelfor="shp" />

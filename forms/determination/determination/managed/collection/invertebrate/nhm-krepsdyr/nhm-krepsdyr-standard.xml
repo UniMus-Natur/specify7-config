@@ -41,6 +41,10 @@
           <cell type="field" id="13" name="preferredTaxon" uitype="text" readonly="true" colspan="9" />
         </row>
         <row>
+          <cell type="label" label="Verbatim / Unmatched Taxon:" labelfor="an" />
+          <cell type="field" id="an" name="alternateName" uitype="text" colspan="9" />
+        </row>
+        <row>
           <cell type="label" labelfor="7" />
           <cell type="field" id="7" name="determinedDate" uitype="formattedtext" uifieldformatter="Date" />
           <cell type="label" labelfor="5" />
@@ -53,10 +57,16 @@
           <cell type="field" id="8" name="qualifier" uitype="text" />
           <cell type="label" label="Verbatim Det. Date:" labelfor="t1" />
           <cell type="field" id="t1" name="text1" uitype="text" />
+          <cell type="label" label="Determined End Date:" labelfor="t4" />
+          <cell type="field" id="t4" name="text4" uitype="text" colspan="1" />
+        </row>
+        <row>
+          <cell type="label" label="Literature Citation:" labelfor="t3" />
+          <cell type="field" id="t3" name="text3" uitype="textareabrief" rows="2" colspan="9" />
         </row>
         <row>
           <cell type="label" labelfor="12" />
-          <cell type="field" id="12" name="remarks" uitype="textareabrief" rows="2" colspan="7" />
+          <cell type="field" id="12" name="remarks" uitype="textareabrief" rows="2" colspan="9" />
         </row>
         <!--<row>
                     <cell type="label" labelfor="9"/>

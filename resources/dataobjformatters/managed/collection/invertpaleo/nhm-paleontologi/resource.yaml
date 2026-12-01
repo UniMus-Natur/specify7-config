@@ -1,0 +1,19 @@
+apiVersion: specli/v3
+kind: AppResource
+metadata:
+  uid: resource:76f4e748ed7f5602
+  name: DataObjFormatters
+  source: managed
+  mimetype: text/xml
+  remoteDescription: DataObjFormatters
+  remoteMetadata: DataObjFormatters
+  level: 0
+  allPermissionLevel: null
+  groupPermissionLevel: null
+  ownerPermissionLevel: null
+scope:
+  level: collection
+  discipline: invertpaleo
+  collection: nhm-paleontologi
+data: resources/dataobjformatters/managed/collection/invertpaleo/nhm-paleontologi/resource.xml
+sha256: sha256:fde301810d267fdfc386b1873ff4b877afadf0c2a6484a504b24cb803c38f0ad

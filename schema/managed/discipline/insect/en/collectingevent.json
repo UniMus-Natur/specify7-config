@@ -438,7 +438,7 @@
     "text5": {
       "desc": "EIS text",
       "format": null,
-      "ishidden": true,
+      "ishidden": false,
       "isrequired": false,
       "isuiformatter": null,
       "name": "EIS text",

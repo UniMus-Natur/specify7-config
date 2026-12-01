@@ -20,7 +20,7 @@
     "barcode": {
       "desc": "Barcode",
       "format": null,
-      "ishidden": true,
+      "ishidden": false,
       "isrequired": false,
       "isuiformatter": null,
       "name": "Barcode",
@@ -491,12 +491,12 @@
       "weblinkname": null
     },
     "text1": {
-      "desc": "User definable",
+      "desc": "Shared barcode",
       "format": null,
-      "ishidden": true,
+      "ishidden": false,
       "isrequired": false,
       "isuiformatter": null,
-      "name": "Text1",
+      "name": "Shared barcode",
       "picklistname": null,
       "type": "text",
       "weblinkname": null

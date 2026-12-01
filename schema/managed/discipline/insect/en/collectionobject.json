@@ -623,12 +623,12 @@
       "weblinkname": null
     },
     "numberofduplicates": {
-      "desc": "Number Of Duplicates",
+      "desc": "Duplicates",
       "format": null,
-      "ishidden": true,
+      "ishidden": false,
       "isrequired": false,
       "isuiformatter": null,
-      "name": "Number Of Duplicates",
+      "name": "Duplicates",
       "picklistname": null,
       "type": "java.lang.Integer",
       "weblinkname": null

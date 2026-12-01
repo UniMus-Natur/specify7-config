@@ -26,6 +26,10 @@
           <cell type="field" id="localityName" name="localityName" uitype="text" colspan="14" />
         </row>
         <row>
+          <cell type="label" label="Detailed Locality:" labelfor="t2" />
+          <cell type="field" id="t2" name="text2" uitype="text" colspan="14" />
+        </row>
+        <row>
           <cell type="label" labelfor="geography" />
           <cell type="field" id="geography" name="geography" uitype="querycbx" initialize="name=Geography" colspan="14" />
         </row>
@@ -40,6 +44,12 @@
           <cell type="field" id="vlon" name="verbatimlongitude" uitype="text" colspan="3" />
           <cell type="label" label="Original Position:" labelfor="yn1" />
           <cell type="field" id="yn1" name="yesno1" uitype="checkbox" initialize="editable=true" colspan="3" />
+        </row>
+        <row>
+          <cell type="label" label="Original Lat:" labelfor="t3" />
+          <cell type="field" id="t3" name="text3" uitype="text" colspan="3" />
+          <cell type="label" label="Original Lon:" labelfor="t4" />
+          <cell type="field" id="t4" name="text4" uitype="text" colspan="3" />
         </row>
         <row>
           <cell type="label" labelfor="5" />

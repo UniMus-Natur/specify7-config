@@ -16,4 +16,4 @@ scope:
   discipline: insect
   collection: nhmo-ent
 data: resources/collectionpreferences/managed/collection/insect/nhmo-ent/resource.json
-sha256: sha256:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a
+sha256: sha256:bbe847409a983f9e95b00c1eae27952809e482a9f63cf79dd8688abf5e65eb3d

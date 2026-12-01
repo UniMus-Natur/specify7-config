@@ -19,7 +19,7 @@
       <rowDef auto="true" cell="p" sep="2px" />
       <rows>
         <row>
-          <cell type="label" label="Sampling Notes:" labelfor="1" />
+          <cell type="label" label="Station No.:" labelfor="1" />
           <cell type="field" id="1" name="stationFieldNumber" uitype="text" />
           <cell type="label" labelfor="2" />
           <cell type="field" id="2" name="startDate" uitype="formattedtext" uifieldformatter="Date" />
@@ -33,6 +33,14 @@
           <cell type="field" id="10" name="endDate" uitype="formattedtext" uifieldformatter="Date" />
           <cell type="label" labelfor="7" />
           <cell type="field" id="7" name="endTime" uitype="text" />
+        </row>
+        <row>
+          <cell type="label" label="Sample / Dredge No.:" labelfor="t3" />
+          <cell type="field" id="t3" name="text3" uitype="text" />
+          <cell type="label" label="Expedition:" labelfor="t4" />
+          <cell type="field" id="t4" name="text4" uitype="text" />
+          <cell type="label" label="Vessel:" labelfor="t5" />
+          <cell type="field" id="t5" name="text5" uitype="text" />
         </row>
         <row>
           <cell type="label" labelfor="4" />

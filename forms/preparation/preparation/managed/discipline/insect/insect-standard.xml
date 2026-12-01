@@ -45,6 +45,10 @@
           <cell type="field" id="4" name="storage" uitype="querycbx" initialize="name=Storage" colspan="3" />
         </row>
         <row>
+          <cell type="label" label="Shared barcode" labelfor="sbc" />
+          <cell type="field" id="sbc" name="text1" uitype="text" colspan="5" />
+        </row>
+        <row>
           <cell type="subview" viewname="DisposalPreparation2" id="4" name="disposalPreparations" defaulttype="table" colspan="12" />
         </row>
       </rows>

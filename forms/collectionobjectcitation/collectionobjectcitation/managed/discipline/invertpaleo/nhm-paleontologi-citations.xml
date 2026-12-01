@@ -12,10 +12,10 @@
   <viewdefs>
     <viewdef type="form" name="CollectionObjectCitation" class="edu.ku.brc.specify.datamodel.CollectionObjectCitation" gettable="edu.ku.brc.af.ui.forms.DataGetterForObj" settable="edu.ku.brc.af.ui.forms.DataSetterForObj">
       <desc>Form For CollectionObjectCitation</desc>
-      <columnDef>100px,2px,210px,515px,p:g</columnDef>
-      <columnDef os="lnx">115px,2px,215px,585px,p:g</columnDef>
-      <columnDef os="mac">130px,2px,236px,664px,p:g</columnDef>
-      <columnDef os="exp">p,2px,p:g,p:g</columnDef>
+      <columnDef>100px,2px,515px,150px,p:g</columnDef>
+      <columnDef os="lnx">115px,2px,585px,150px,p:g</columnDef>
+      <columnDef os="mac">130px,2px,664px,160px,p:g</columnDef>
+      <columnDef os="exp">p,2px,p:g(4),p,p:g</columnDef>
       <rowDef auto="true" sep="2px" cell="p" />
       <rows>
         <row>
@@ -24,17 +24,17 @@
           <cell type="field" id="isfig" name="isFigured" uitype="checkbox" initialize="editable=true" />
         </row>
         <row>
-          <cell type="label" labelfor="20" />
-          <cell type="field" id="20" name="figureNumber" />
+          <cell type="label" labelfor="20" label="Figure / Page Ref (FIGUR)" />
+          <cell type="field" id="20" name="figureNumber" label="Figure / Page Ref (FIGUR)" />
         </row>
-        <row>
+        <!--<row>
           <cell type="label" labelfor="21" />
           <cell type="field" id="21" name="pageNumber" />
         </row>
         <row>
           <cell type="label" labelfor="22" />
           <cell type="field" id="22" name="plateNumber" />
-        </row>
+        </row>-->
         <row>
           <cell type="label" labelfor="2" label="Published taxon name" />
           <cell type="field" id="2" name="remarks" uitype="textareabrief" rows="2" colspan="2" />

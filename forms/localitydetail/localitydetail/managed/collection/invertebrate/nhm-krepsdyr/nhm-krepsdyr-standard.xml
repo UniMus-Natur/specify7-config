@@ -30,6 +30,12 @@
           <cell type="field" id="sdu" name="startDepthUnit" uitype="text" initialize="visible=false" default="m" />
           <cell type="field" id="edu" name="endDepthUnit" uitype="text" initialize="visible=false" default="m" />
         </row>
+        <row>
+          <cell type="label" label="Verbatim Depth:" labelfor="sdv" />
+          <cell type="field" id="sdv" name="startDepthVerbatim" uitype="text" colspan="3" />
+          <cell type="label" label="Verbatim Depth Unit:" labelfor="t1" />
+          <cell type="field" id="t1" name="text1" uitype="text" colspan="3" />
+        </row>
         <!--<row>
                     <cell type="label" labelfor="bm"/>
                     <cell type="field" id="bm" name="baseMeridian" uitype="text"/>

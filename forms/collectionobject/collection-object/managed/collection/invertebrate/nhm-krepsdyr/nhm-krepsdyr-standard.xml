@@ -36,6 +36,14 @@
           <cell type="field" id="5" name="catalogedDate" uitype="formattedtext" uifieldformatter="Date" />
         </row>
         <row>
+          <cell type="label" label="KortID:" labelfor="altcat" />
+          <cell type="field" id="altcat" name="altCatalogNumber" uitype="text" />
+          <cell type="label" label="Donor:" labelfor="t2" />
+          <cell type="field" id="t2" name="text2" uitype="text" colspan="3" />
+          <cell type="label" label="Index Card Scan(s):" labelfor="t5" />
+          <cell type="field" id="t5" name="text5" uitype="text" />
+        </row>
+        <row>
           <cell type="subview" viewname="Determination" id="6" name="determinations" colspan="14" rows="5" />
         </row>
         <row>
@@ -49,9 +57,19 @@
         </row>
         <row>
           <cell type="label" label="Condition:" labelfor="oj" />
-          <cell type="field" id="oj" name="objectCondition" uitype="text" colspan="3" />
+          <cell type="field" id="oj" name="objectCondition" uitype="text" />
+          <cell type="label" label="Condition Date:" labelfor="cd1" />
+          <cell type="field" id="cd1" name="date1" uitype="formattedtext" uifieldformatter="Date" colspan="3" />
           <cell type="label" label="Photo Voucher:" labelfor="yn1" />
-          <cell type="field" id="yn1" name="yesNo1" uitype="checkbox" initialize="editable=true" colspan="3" />
+          <cell type="field" id="yn1" name="yesNo1" uitype="checkbox" initialize="editable=true" />
+        </row>
+        <row>
+          <cell type="label" label="Loan / Loss Notes:" labelfor="t1" />
+          <cell type="field" id="t1" name="text1" uitype="text" colspan="12" />
+        </row>
+        <row>
+          <cell type="label" label="Specimen Photo URLs:" labelfor="t4" />
+          <cell type="field" id="t4" name="text4" uitype="textareabrief" rows="2" colspan="12" />
         </row>
         <row>
           <cell type="separator" label="Attachments" colspan="14" />

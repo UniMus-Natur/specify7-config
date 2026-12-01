@@ -16,4 +16,4 @@ scope:
   discipline: invertpaleo
   collection: nhm-paleontologi
 data: resources/collectionpreferences/managed/collection/invertpaleo/nhm-paleontologi/resource.json
-sha256: sha256:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a
+sha256: sha256:87ceb6b03913b51f18323174af7adb185dc7dfe12ab414fef4d2a4606c6a2815

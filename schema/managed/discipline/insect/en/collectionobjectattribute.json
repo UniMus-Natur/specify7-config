@@ -117,12 +117,12 @@
       "weblinkname": null
     },
     "integer1": {
-      "desc": "No. of individuals",
+      "desc": "Individuals (attribute)",
       "format": null,
-      "ishidden": true,
+      "ishidden": false,
       "isrequired": false,
       "isuiformatter": null,
-      "name": "No. of individuals",
+      "name": "Individuals (attribute)",
       "picklistname": null,
       "type": "java.lang.Integer",
       "weblinkname": null
@@ -964,12 +964,12 @@
       "weblinkname": null
     },
     "text3": {
-      "desc": "Owner",
+      "desc": "Full owner",
       "format": null,
-      "ishidden": true,
+      "ishidden": false,
       "isrequired": false,
       "isuiformatter": null,
-      "name": "Owner",
+      "name": "Full owner",
       "picklistname": null,
       "type": "text",
       "weblinkname": null
