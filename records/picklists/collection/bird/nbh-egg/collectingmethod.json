@@ -1,0 +1,50 @@
+{
+  "apiVersion": "specli/v3",
+  "definition": {
+    "fieldname": null,
+    "filterfieldname": null,
+    "filtervalue": null,
+    "formatter": null,
+    "issystem": true,
+    "name": "CollectingMethod",
+    "readonly": true,
+    "sizelimit": 5,
+    "sorttype": null,
+    "tablename": null,
+    "type": 0
+  },
+  "items": [
+    {
+      "ordinal": null,
+      "title": "Shot",
+      "value": "Shot"
+    },
+    {
+      "ordinal": null,
+      "title": "Salvage",
+      "value": "Salvage"
+    },
+    {
+      "ordinal": null,
+      "title": "Mist Net",
+      "value": "Mist Net"
+    },
+    {
+      "ordinal": null,
+      "title": "Egg Collecting",
+      "value": "Egg Collecting"
+    },
+    {
+      "ordinal": null,
+      "title": "Trap",
+      "value": "Trap"
+    }
+  ],
+  "kind": "Picklist",
+  "name": "CollectingMethod",
+  "scope": {
+    "collection": "NBH-egg",
+    "discipline": "bird",
+    "level": "collection"
+  }
+}

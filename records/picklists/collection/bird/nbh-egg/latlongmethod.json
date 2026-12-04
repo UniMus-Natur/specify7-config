@@ -1,0 +1,60 @@
+{
+  "apiVersion": "specli/v3",
+  "definition": {
+    "fieldname": null,
+    "filterfieldname": null,
+    "filtervalue": null,
+    "formatter": null,
+    "issystem": true,
+    "name": "LatLongMethod",
+    "readonly": true,
+    "sizelimit": 7,
+    "sorttype": null,
+    "tablename": null,
+    "type": 0
+  },
+  "items": [
+    {
+      "ordinal": null,
+      "title": "Unknown",
+      "value": "Unknown"
+    },
+    {
+      "ordinal": null,
+      "title": "Dead Reckoning",
+      "value": "Dead Reckoning"
+    },
+    {
+      "ordinal": null,
+      "title": "Gazetteer",
+      "value": "Gazetteer"
+    },
+    {
+      "ordinal": null,
+      "title": "GPS",
+      "value": "GPS"
+    },
+    {
+      "ordinal": null,
+      "title": "Map",
+      "value": "Map"
+    },
+    {
+      "ordinal": null,
+      "title": "None",
+      "value": "None"
+    },
+    {
+      "ordinal": null,
+      "title": "Sextant",
+      "value": "Sextant"
+    }
+  ],
+  "kind": "Picklist",
+  "name": "LatLongMethod",
+  "scope": {
+    "collection": "NBH-egg",
+    "discipline": "bird",
+    "level": "collection"
+  }
+}

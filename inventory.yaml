@@ -1,6 +1,15 @@
 apiVersion: specli/v3
 kind: Inventory
 resources:
+- uid: picklist:000fba73b9e57f55
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/relativeagedatingmethod.json
 - uid: picklist:00db0993faaf9e73
   kind: Picklist
   source: managed
@@ -181,6 +190,15 @@ resources:
     discipline: karplanter-moser
     collection: NHM-karplanter
   path: records/picklists/collection/karplanter-moser/nhm-karplanter/accessiontype.json
+- uid: picklist:09ff2fce0f67ea44
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/nbh-nest-type.json
 - uid: picklist:0a5747d8849accf9
   kind: Picklist
   source: managed
@@ -217,6 +235,15 @@ resources:
     discipline: karplanter-moser
     collection: BG-G
   path: records/picklists/collection/karplanter-moser/bg-g/systemcogtypes.json
+- uid: picklist:0c646f92475e3554
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/agentidentifiertype.json
 - uid: picklist:0d97652a75d8ceb0
   kind: Picklist
   source: managed
@@ -325,6 +352,15 @@ resources:
     discipline: mammal
     collection: NTNU Mammals
   path: records/picklists/collection/mammal/ntnu-mammals/deaccessionstatus.json
+- uid: picklist:184164543913165e
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/accessiontype.json
 - uid: picklist:19c85c119ed81a27
   kind: Picklist
   source: managed
@@ -352,6 +388,15 @@ resources:
     discipline: karplanter-moser
     collection: TROM-V
   path: records/picklists/collection/karplanter-moser/trom-v/agentidentifiertype.json
+- uid: picklist:1b004a9c78ad2be8
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/deaccessionagentrole.json
 - uid: picklist:1b0d34a7dfc9a89f
   kind: Picklist
   source: managed
@@ -532,6 +577,15 @@ resources:
     discipline: geology
     collection: NHM-mineralogi
   path: records/picklists/collection/geology/nhm-mineralogi/disciplinetype.json
+- uid: picklist:227bb4ee7b068204
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/preptype.json
 - uid: picklist:22ce0836fa53bfe5
   kind: Picklist
   source: managed
@@ -577,6 +631,15 @@ resources:
     discipline: karplanter-moser
     collection: BG-S
   path: records/picklists/collection/karplanter-moser/bg-s/deaccessionstatus.json
+- uid: picklist:25dcc6c88c151468
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/numberingscheme.json
 - uid: picklist:26181dedd8438301
   kind: Picklist
   source: managed
@@ -640,6 +703,15 @@ resources:
     discipline: karplanter-moser
     collection: SVG-V
   path: records/picklists/collection/karplanter-moser/svg-v/accessiontype.json
+- uid: picklist:2940ab0430f838d9
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/nbh-collected-as.json
 - uid: picklist:29700c6420c3e932
   kind: Picklist
   source: managed
@@ -703,6 +775,15 @@ resources:
     discipline: karplanter-moser
     collection: SVG-V
   path: records/picklists/collection/karplanter-moser/svg-v/deaccessionagentrole.json
+- uid: picklist:2d4c083da966b382
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/agetype.json
 - uid: picklist:2da1b63d35f49cfb
   kind: Picklist
   source: managed
@@ -784,6 +865,15 @@ resources:
     discipline: invertpaleo
     collection: NHM-paleontologi
   path: records/picklists/collection/invertpaleo/nhm-paleontologi/materialsample.json
+- uid: picklist:30395dc6ba65173e
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/disposalagentrole.json
 - uid: picklist:30c8a9f46d187c78
   kind: Picklist
   source: managed
@@ -847,6 +937,15 @@ resources:
     discipline: karplanter-moser
     collection: KMN-V
   path: records/picklists/collection/karplanter-moser/kmn-v/accessionrole.json
+- uid: picklist:349ae66a75a41162
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/collectingmethod.json
 - uid: picklist:34aaa4ef1647dc44
   kind: Picklist
   source: managed
@@ -973,6 +1072,15 @@ resources:
     discipline: invertebrate
     collection: NHM-krepsdyr
   path: records/picklists/collection/invertebrate/nhm-krepsdyr/deaccessiontype.json
+- uid: picklist:3c04a13400e2491a
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/shipmentmethod.json
 - uid: picklist:3c6613a51f5d1cd0
   kind: Picklist
   source: managed
@@ -1027,6 +1135,15 @@ resources:
     discipline: invertebrate
     collection: NHM-krepsdyr
   path: records/picklists/collection/invertebrate/nhm-krepsdyr/countqualifier.json
+- uid: picklist:3dc712de3fc66854
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/method.json
 - uid: picklist:3dde33ed3876f615
   kind: Picklist
   source: managed
@@ -1135,6 +1252,15 @@ resources:
     discipline: karplanter-moser
     collection: KMN-V
   path: records/picklists/collection/karplanter-moser/kmn-v/disposaltype.json
+- uid: picklist:4354912ac11890ce
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/borrowrole.json
 - uid: picklist:44361d4e7234394f
   kind: Picklist
   source: managed
@@ -1387,6 +1513,15 @@ resources:
     discipline: insect
     collection: NHMO-ENT
   path: records/picklists/collection/insect/nhmo-ent/treatmenttype.json
+- uid: picklist:51e3636739683e97
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/typeofaddr.json
 - uid: picklist:52360b32b1528882
   kind: Picklist
   source: managed
@@ -1819,6 +1954,15 @@ resources:
     discipline: karplanter-moser
     collection: NTNU-karplanter
   path: records/picklists/collection/karplanter-moser/ntnu-karplanter/cogtypes.json
+- uid: picklist:6301a68d2ff1e27f
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/accessionstatus.json
 - uid: picklist:63a3cb398b4216c1
   kind: Picklist
   source: managed
@@ -1900,6 +2044,15 @@ resources:
     discipline: karplanter-moser
     collection: TROM-Hageherbariet
   path: records/picklists/collection/karplanter-moser/trom-hageherbariet/accessiontype.json
+- uid: picklist:6925e886706ca181
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/cogtypes.json
 - uid: picklist:6991c4b83e412fce
   kind: Picklist
   source: managed
@@ -2152,6 +2305,15 @@ resources:
     discipline: invertpaleo
     collection: NHM-paleontologi
   path: records/picklists/collection/invertpaleo/nhm-paleontologi/referenceworktype.json
+- uid: picklist:74d9dc257694e151
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/referenceworktype.json
 - uid: picklist:751a0676162008ef
   kind: Picklist
   source: managed
@@ -2170,6 +2332,15 @@ resources:
     discipline: karplanter-moser
     collection: BG-S
   path: records/picklists/collection/karplanter-moser/bg-s/division.json
+- uid: picklist:758f92fb985026d1
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/agenttitles.json
 - uid: picklist:75975a906c27f685
   kind: Picklist
   source: managed
@@ -2314,6 +2485,15 @@ resources:
     discipline: bird
     collection: NTNU Birds
   path: records/picklists/collection/bird/ntnu-birds/typestatus.json
+- uid: picklist:7bcd3186e8c3ad10
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/absoluteagedatingmethod.json
 - uid: picklist:7c68006604b48419
   kind: Picklist
   source: managed
@@ -2746,6 +2926,15 @@ resources:
     discipline: karplanter-moser
     collection: SVG-V
   path: records/picklists/collection/karplanter-moser/svg-v/permittype.json
+- uid: picklist:9185c28d340893d1
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/deaccessiontype.json
 - uid: picklist:919c250d679dec8b
   kind: Picklist
   source: managed
@@ -2773,6 +2962,15 @@ resources:
     discipline: bird
     collection: NTNU Birds
   path: records/picklists/collection/bird/ntnu-birds/discipline.json
+- uid: picklist:927f890ec35218ec
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/collectionobjecttype.json
 - uid: picklist:92b3b07ed0488c12
   kind: Picklist
   source: managed
@@ -2800,6 +2998,15 @@ resources:
     discipline: geology
     collection: NHM-mineralogi
   path: records/picklists/collection/geology/nhm-mineralogi/quality.json
+- uid: picklist:9526a946cf58192e
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/discipline.json
 - uid: picklist:956be7f3106eb0d5
   kind: Picklist
   source: managed
@@ -3016,6 +3223,15 @@ resources:
     discipline: karplanter-moser
     collection: NTNU-karplanter
   path: records/picklists/collection/karplanter-moser/ntnu-karplanter/agentidentifiertype.json
+- uid: picklist:a22b1378edc0259b
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/disciplinetype.json
 - uid: picklist:a22b71bb5e0b55f6
   kind: Picklist
   source: managed
@@ -3025,6 +3241,15 @@ resources:
     discipline: karplanter-moser
     collection: SVG-V
   path: records/picklists/collection/karplanter-moser/svg-v/collectingmethod.json
+- uid: picklist:a358956c31fe8309
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/loanagentrole.json
 - uid: picklist:a3aaaca5218f7959
   kind: Picklist
   source: managed
@@ -3034,6 +3259,15 @@ resources:
     discipline: bird
     collection: NTNU Birds
   path: records/picklists/collection/bird/ntnu-birds/taxonlabelformatter.json
+- uid: picklist:a3f17ccccf76edac
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/treatmenttype.json
 - uid: picklist:a42fbb09d44094db
   kind: Picklist
   source: managed
@@ -3331,6 +3565,15 @@ resources:
     discipline: invertpaleo
     collection: NHM-paleontologi
   path: records/picklists/collection/invertpaleo/nhm-paleontologi/discipline.json
+- uid: picklist:b5acf3e1eb7af721
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/materialsample.json
 - uid: picklist:b5c3cc6fc5778b7c
   kind: Picklist
   source: managed
@@ -3340,6 +3583,24 @@ resources:
     discipline: karplanter-moser
     collection: TROM-Hageherbariet
   path: records/picklists/collection/karplanter-moser/trom-hageherbariet/deaccessionagentrole.json
+- uid: picklist:b7b7d65dd8bdede9
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/lifestage.json
+- uid: picklist:b7e1a7fd45d60d6c
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/disposaltype.json
 - uid: picklist:b8f1d235801f01e9
   kind: Picklist
   source: managed
@@ -3385,6 +3646,15 @@ resources:
     discipline: karplanter-moser
     collection: TROM-Hageherbariet
   path: records/picklists/collection/karplanter-moser/trom-hageherbariet/typeofaddr.json
+- uid: picklist:bb7eb7330e1e7b32
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/biologicalsex.json
 - uid: picklist:bbb845558aa60650
   kind: Picklist
   source: managed
@@ -3610,6 +3880,15 @@ resources:
     discipline: insect
     collection: NHMO-ENT
   path: records/picklists/collection/insect/nhmo-ent/permittype.json
+- uid: picklist:c522f97cc64060ca
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/latlongmethod.json
 - uid: picklist:c5f5e7ce9b6d7554
   kind: Picklist
   source: managed
@@ -3655,6 +3934,15 @@ resources:
     discipline: invertpaleo
     collection: NHM-paleontologi
   path: records/picklists/collection/invertpaleo/nhm-paleontologi/agentvariant.json
+- uid: picklist:c68b7ee199dc4270
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/taxonlabelformatter.json
 - uid: picklist:c6eccbd7850ae21b
   kind: Picklist
   source: managed
@@ -3691,6 +3979,15 @@ resources:
     discipline: karplanter-moser
     collection: NHM-karplanter
   path: records/picklists/collection/karplanter-moser/nhm-karplanter/phenology.json
+- uid: picklist:c887300cd427791d
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/permittype.json
 - uid: picklist:c89f351c34e80928
   kind: Picklist
   source: managed
@@ -3916,6 +4213,15 @@ resources:
     discipline: mammal
     collection: NTNU Mammals
   path: records/picklists/collection/mammal/ntnu-mammals/typeofaddr.json
+- uid: picklist:d370967020080474
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/accessionrole.json
 - uid: picklist:d420d015f0fee0fa
   kind: Picklist
   source: managed
@@ -3961,6 +4267,15 @@ resources:
     discipline: karplanter-moser
     collection: TROM-Hageherbariet
   path: records/picklists/collection/karplanter-moser/trom-hageherbariet/division.json
+- uid: picklist:d748a3a14566d51d
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/preparation.json
 - uid: picklist:d77bdcb9ccbaaa81
   kind: Picklist
   source: managed
@@ -4150,6 +4465,15 @@ resources:
     discipline: karplanter-moser
     collection: TROM-V
   path: records/picklists/collection/karplanter-moser/trom-v/taxonlabelformatter.json
+- uid: picklist:df51540b1e3d32db
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/containertype.json
 - uid: picklist:dfe9df9891978d08
   kind: Picklist
   source: managed
@@ -4249,6 +4573,15 @@ resources:
     discipline: karplanter-moser
     collection: KMN-V
   path: records/picklists/collection/karplanter-moser/kmn-v/disciplinetype.json
+- uid: picklist:e3fa04fa99088be5
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/typestatus.json
 - uid: picklist:e40310e23827028c
   kind: Picklist
   source: managed
@@ -4366,6 +4699,15 @@ resources:
     discipline: karplanter-moser
     collection: BG-S
   path: records/picklists/collection/karplanter-moser/bg-s/lifestage.json
+- uid: picklist:ec31e8956f0c333e
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/moleculetype.json
 - uid: picklist:ec3c7bf3be92654f
   kind: Picklist
   source: managed
@@ -4429,6 +4771,15 @@ resources:
     discipline: karplanter-moser
     collection: TROM-Hageherbariet
   path: records/picklists/collection/karplanter-moser/trom-hageherbariet/numberingscheme.json
+- uid: picklist:edb6d7cc299f047a
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/division.json
 - uid: picklist:edd6e17509254093
   kind: Picklist
   source: managed
@@ -4510,6 +4861,15 @@ resources:
     discipline: insect
     collection: NHMO-ENT
   path: records/picklists/collection/insect/nhmo-ent/agenttitles.json
+- uid: picklist:f0ef8b5fcd6790f2
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/department.json
 - uid: picklist:f196705acb04ff40
   kind: Picklist
   source: managed
@@ -4582,6 +4942,24 @@ resources:
     discipline: karplanter-moser
     collection: TROM-V
   path: records/picklists/collection/karplanter-moser/trom-v/moleculetype.json
+- uid: picklist:f5d8eb9986c2b7f4
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/deaccessionstatus.json
+- uid: picklist:f65d13b5d5120608
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/agentvariant.json
 - uid: picklist:f68e9f374c55ae5b
   kind: Picklist
   source: managed
@@ -4753,6 +5131,15 @@ resources:
     discipline: insect
     collection: NHMO-ENT
   path: records/picklists/collection/insect/nhmo-ent/moleculetype.json
+- uid: picklist:fd33fd947bee929b
+  kind: Picklist
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: NBH-egg
+  path: records/picklists/collection/bird/nbh-egg/systemcogtypes.json
 - uid: picklist:fd63b7e00a6f3fa9
   kind: Picklist
   source: managed
@@ -5096,6 +5483,16 @@ resources:
     collection: nhm-karplanter
     username: michato
   reason: personal resources disabled by workspace policy
+- uid: resource-excluded:88a1ebacd6c27367
+  kind: AppResource
+  source: managed
+  status: excluded
+  scope:
+    level: personal
+    discipline: bird
+    collection: nbh-egg
+    username: ivanpr
+  reason: personal resources disabled by workspace policy
 - uid: resource-excluded:948cca49cafd52a8
   kind: AppResource
   source: managed
@@ -5125,6 +5522,16 @@ resources:
     discipline: karplanter-moser
     collection: bg-g
     username: gunnhilm
+  reason: personal resources disabled by workspace policy
+- uid: resource-excluded:a281427d9e1b3dd3
+  kind: AppResource
+  source: managed
+  status: excluded
+  scope:
+    level: personal
+    discipline: karplanter-moser
+    collection: ntnu-karplanter
+    username: ivanpr
   reason: personal resources disabled by workspace policy
 - uid: resource-excluded:a31c2ecceebc05af
   kind: AppResource
@@ -5225,6 +5632,16 @@ resources:
     discipline: karplanter-moser
     collection: ntnu-karplanter
     username: michato
+  reason: personal resources disabled by workspace policy
+- uid: resource-excluded:f40b1227cc2b4f51
+  kind: AppResource
+  source: managed
+  status: excluded
+  scope:
+    level: personal
+    discipline: karplanter-moser
+    collection: bg-s
+    username: eirikri
   reason: personal resources disabled by workspace policy
 - uid: resource-excluded:f9e763d1eacb9b7c
   kind: AppResource
@@ -5412,6 +5829,15 @@ resources:
     discipline: mammal
     collection: ntnu-mammals
   path: resources/collectionpreferences/managed/collection/mammal/ntnu-mammals/resource.yaml
+- uid: resource:8f104fe92b3b4fb0
+  kind: AppResource
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: nbh-egg
+  path: resources/collectionpreferences/managed/collection/bird/nbh-egg/resource.yaml
 - uid: resource:901698fcf2f72148
   kind: AppResource
   source: managed
@@ -5689,6 +6115,15 @@ resources:
     discipline: geology
     collection: nhm-mineralogi
   path: viewsets/managed/collection/geology/nhm-mineralogi/nhm-mineralogi-standard.yaml
+- uid: viewset:2a7a70ddd0c89a66
+  kind: Viewset
+  source: managed
+  status: present
+  scope:
+    level: collection
+    discipline: bird
+    collection: nbh-egg
+  path: viewsets/managed/collection/bird/nbh-egg/nbh-egg-standard.yaml
 - uid: viewset:3600120bd1fc548f
   kind: Viewset
   source: vendor

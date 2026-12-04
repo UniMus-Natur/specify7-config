@@ -328,7 +328,7 @@
     "qualifier": {
       "desc": "A term to qualify the identification of the taxon name when doubts have arisen as to its identity or as a comparison to a given name (e.g. \"cf.\" or \"aff.\").",
       "format": null,
-      "ishidden": true,
+      "ishidden": false,
       "isrequired": false,
       "isuiformatter": null,
       "name": "Qualifier",
@@ -383,7 +383,7 @@
     "text2": {
       "desc": "User definable.",
       "format": null,
-      "ishidden": true,
+      "ishidden": false,
       "isrequired": false,
       "isuiformatter": null,
       "name": "Mineral Group",
@@ -394,7 +394,7 @@
     "text3": {
       "desc": "Text3",
       "format": null,
-      "ishidden": true,
+      "ishidden": false,
       "isrequired": false,
       "isuiformatter": null,
       "name": "Associated Minerals",
@@ -405,10 +405,10 @@
     "text4": {
       "desc": "Text4",
       "format": null,
-      "ishidden": true,
+      "ishidden": false,
       "isrequired": false,
       "isuiformatter": null,
-      "name": "Text4",
+      "name": "Variety",
       "picklistname": null,
       "type": "java.lang.String",
       "weblinkname": null

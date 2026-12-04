@@ -1,0 +1,62 @@
+apiVersion: specli/v3
+kind: Viewset
+metadata:
+  uid: viewset:2a7a70ddd0c89a66
+  name: NBH-egg standard
+  source: managed
+  remoteName: NBH-egg standard
+  filename: null
+  description: null
+  remoteMetadata: null
+  level: 0
+scope:
+  level: collection
+  discipline: bird
+  collection: nbh-egg
+rootAttributes:
+  name: NBH-egg standard
+  i18nresname: views
+members:
+- path: forms/collectionobject/collection-object/managed/collection/bird/nbh-egg/nbh-egg-standard.xml
+  sha256: sha256:7264c091503f9f7c68dced14a790c3baaee04da40c34b1bebdf97e6cb0b93d3c
+- path: forms/collectionobjectattribute/eggattributes/managed/collection/bird/nbh-egg/nbh-egg-standard.xml
+  sha256: sha256:b90b8525a0f1582125a49335613e51bcffc12244f3c6cde098c5ecadfb070c90
+- path: forms/determination/determination/managed/collection/bird/nbh-egg/nbh-egg-standard.xml
+  sha256: sha256:139f5589ca9e8c47d9e2adb8dc676a74f15204f670835ac12155984c2df8423c
+- path: forms/collectingevent/collectingeventsub/managed/collection/bird/nbh-egg/nbh-egg-standard.xml
+  sha256: sha256:b307c3355daea226fefd2d9a2ff84f989993d151f08614fd3f26ecbe069cf09a
+- path: forms/preparation/preparation/managed/collection/bird/nbh-egg/nbh-egg-standard.xml
+  sha256: sha256:1b8ee316f3d9cbaa3fee5ca648f8c0df89797d2fc7c069904b95da92864f9bec
+- path: forms/locality/locality/managed/collection/bird/nbh-egg/nbh-egg-standard.xml
+  sha256: sha256:178583f05a19cececace05dd86b781a2c771313f87a01d11f219098d3432a4f1
+- path: forms/localitydetail/localitydetail/managed/collection/bird/nbh-egg/nbh-egg-standard.xml
+  sha256: sha256:331b9e7a897a9d38af2a3a9776da9800eac66c292d7507d688cae4d5144737bb
+- path: forms/geocoorddetail/geocoorddetail/managed/collection/bird/nbh-egg/nbh-egg-standard.xml
+  sha256: sha256:b0c7c53a10a85a600f33bb79497cc04df1c826d2e0477380083c0a55302d81fa
+order:
+  views:
+  - CollectionObject
+  - EggAttributes
+  - Determination
+  - DeterminationViewOnly
+  - CollectingEventSub
+  - Preparation
+  - Locality
+  - LocalityDetail
+  - GeoCoordDetail
+  viewdefs:
+  - Collection Object
+  - EggAttributes
+  - Determination Table
+  - Determination
+  - CollectingEventSub
+  - Preparation Table
+  - Preparation
+  - Locality
+  - LocalityDetail
+  - GeoCoordDetail
+support: {}
+knownIssues:
+  unresolvedViewdefs: []
+deletions: []
+canonicalSha256: sha256:e17f9cd8d36ebcf6dd84570139e89cb923909df524827ba3b439926ec4f7e4df

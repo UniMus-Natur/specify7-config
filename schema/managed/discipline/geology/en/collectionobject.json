@@ -97,7 +97,7 @@
     "catalogeddateverbatim": {
       "desc": "The verbatim date the specimen was collected.",
       "format": null,
-      "ishidden": true,
+      "ishidden": false,
       "isrequired": false,
       "isuiformatter": null,
       "name": "Cataloged Date Verbatim",
@@ -856,7 +856,7 @@
     "text4": {
       "desc": "Text4",
       "format": null,
-      "ishidden": true,
+      "ishidden": false,
       "isrequired": false,
       "isuiformatter": null,
       "name": "Exchanged / Disposition",
@@ -867,7 +867,7 @@
     "text5": {
       "desc": "Text5",
       "format": null,
-      "ishidden": true,
+      "ishidden": false,
       "isrequired": false,
       "isuiformatter": null,
       "name": "Previous Owner / Provenance",

@@ -482,7 +482,7 @@
     "storagelocation": {
       "desc": "Storage Location",
       "format": null,
-      "ishidden": true,
+      "ishidden": false,
       "isrequired": false,
       "isuiformatter": null,
       "name": "Primary Storage Location",
@@ -493,7 +493,7 @@
     "text1": {
       "desc": "User definable",
       "format": null,
-      "ishidden": true,
+      "ishidden": false,
       "isrequired": false,
       "isuiformatter": null,
       "name": "Temporary Storage",
@@ -548,10 +548,10 @@
     "text2": {
       "desc": "User definable",
       "format": null,
-      "ishidden": true,
+      "ishidden": false,
       "isrequired": false,
       "isuiformatter": null,
-      "name": "Text2",
+      "name": "Verbatim Pieces / Container",
       "picklistname": null,
       "type": "text",
       "weblinkname": null

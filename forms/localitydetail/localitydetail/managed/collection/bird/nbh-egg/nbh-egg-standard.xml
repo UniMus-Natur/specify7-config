@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<viewset name="NBH-egg standard" i18nresname="views">
+  <views>
+    <view name="LocalityDetail" class="edu.ku.brc.specify.datamodel.LocalityDetail">
+      <desc>LocalityDetail subform: verbatim grid references.</desc>
+      <altviews>
+        <altview name="LocalityDetail View" viewdef="LocalityDetail" mode="view" />
+        <altview name="LocalityDetail Edit" viewdef="LocalityDetail" mode="edit" default="true" />
+      </altviews>
+    </view>
+  </views>
+  <viewdefs>
+    <viewdef type="form" name="LocalityDetail" class="edu.ku.brc.specify.datamodel.LocalityDetail" gettable="edu.ku.brc.af.ui.forms.DataGetterForObj" settable="edu.ku.brc.af.ui.forms.DataSetterForObj">
+      <desc>Verbatim grid references (NBH-egg).</desc>
+      <columnDef>100px,2px,160px,5px,110px,2px,130px,5px,110px,2px,130px,p:g</columnDef>
+      <columnDef os="lnx">115px,2px,170px,5px,125px,2px,130px,5px,125px,2px,130px,p:g</columnDef>
+      <columnDef os="mac">130px,2px,190px,5px,140px,2px,150px,5px,140px,2px,150px,p:g</columnDef>
+      <columnDef os="exp">p,2px,p:g(2),5px:g,p,2px,p:g(2),5px:g,p,2px,p:g(2)</columnDef>
+      <rowDef auto="true" cell="p" sep="2px" />
+      <rows>
+        <row>
+          <cell type="label" label="MGRS (verbatim):" labelfor="t1" />
+          <cell type="field" id="t1" name="text1" uitype="text" colspan="5" />
+          <cell type="label" label="MGRS zone:" labelfor="mz" />
+          <cell type="field" id="mz" name="mgrsZone" uitype="text" />
+        </row>
+        <row>
+          <cell type="label" label="Map sheet:" labelfor="t2" />
+          <cell type="field" id="t2" name="text2" uitype="text" />
+          <cell type="label" label="10 km square (UTM-rute):" labelfor="t3" />
+          <cell type="field" id="t3" name="text3" uitype="text" />
+          <cell type="label" label="UTM zone:" labelfor="uz" />
+          <cell type="field" id="uz" name="utmZone" uitype="text" />
+        </row>
+      </rows>
+    </viewdef>
+  </viewdefs>
+</viewset>

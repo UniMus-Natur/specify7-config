@@ -138,10 +138,6 @@
           <cell type="field" id="ds1" uitype="plugin" name="this" initialize="name=PartialDateUI;df=date1;tp=date1Precision" uifieldformatter="Date" />
         </row>
         <row>
-          <cell type="label" label="Administrative" labelfor="t8" />
-          <cell type="field" id="t8" name="text8" uitype="textareabrief" rows="2" colspan="10" readonly="true" />
-        </row>
-        <row>
           <cell type="separator" label="Migration archive" colspan="12" />
         </row>
         <row>

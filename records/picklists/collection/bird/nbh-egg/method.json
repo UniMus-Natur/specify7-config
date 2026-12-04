@@ -1,0 +1,45 @@
+{
+  "apiVersion": "specli/v3",
+  "definition": {
+    "fieldname": null,
+    "filterfieldname": null,
+    "filtervalue": null,
+    "formatter": null,
+    "issystem": true,
+    "name": "Method",
+    "readonly": true,
+    "sizelimit": 4,
+    "sorttype": null,
+    "tablename": null,
+    "type": 0
+  },
+  "items": [
+    {
+      "ordinal": null,
+      "title": "Unknown",
+      "value": "Unknown"
+    },
+    {
+      "ordinal": null,
+      "title": "Hand",
+      "value": "Hand"
+    },
+    {
+      "ordinal": null,
+      "title": "Net",
+      "value": "Net"
+    },
+    {
+      "ordinal": null,
+      "title": "Trap",
+      "value": "Trap"
+    }
+  ],
+  "kind": "Picklist",
+  "name": "Method",
+  "scope": {
+    "collection": "NBH-egg",
+    "discipline": "bird",
+    "level": "collection"
+  }
+}

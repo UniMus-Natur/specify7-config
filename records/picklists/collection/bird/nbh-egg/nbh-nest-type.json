@@ -1,0 +1,55 @@
+{
+  "apiVersion": "specli/v3",
+  "definition": {
+    "fieldname": null,
+    "filterfieldname": null,
+    "filtervalue": null,
+    "formatter": null,
+    "issystem": false,
+    "name": "NBH Nest type",
+    "readonly": true,
+    "sizelimit": 50,
+    "sorttype": null,
+    "tablename": null,
+    "type": 0
+  },
+  "items": [
+    {
+      "ordinal": 0,
+      "title": "Natural nest",
+      "value": "Natural nest"
+    },
+    {
+      "ordinal": 1,
+      "title": "Nestbox",
+      "value": "Nestbox"
+    },
+    {
+      "ordinal": 2,
+      "title": "Artificial nest",
+      "value": "Artificial nest"
+    },
+    {
+      "ordinal": 3,
+      "title": "Outside of nest",
+      "value": "Outside of nest"
+    },
+    {
+      "ordinal": 4,
+      "title": "Other",
+      "value": "Other"
+    },
+    {
+      "ordinal": 5,
+      "title": "Unknown",
+      "value": "Unknown"
+    }
+  ],
+  "kind": "Picklist",
+  "name": "NBH Nest type",
+  "scope": {
+    "collection": "NBH-egg",
+    "discipline": "bird",
+    "level": "collection"
+  }
+}

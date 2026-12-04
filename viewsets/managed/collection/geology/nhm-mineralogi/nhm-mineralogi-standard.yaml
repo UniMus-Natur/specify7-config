@@ -18,7 +18,7 @@ rootAttributes:
   i18nresname: views
 members:
 - path: forms/collectionobject/collection-object/managed/collection/geology/nhm-mineralogi/nhm-mineralogi-standard.xml
-  sha256: sha256:fd70f9c404d89cc9cb37fc3d57e495f4b935c06b420f67f9fa0261c291b2df07
+  sha256: sha256:deda42a570a6a4b78e0bf481680b02a82bbbb092c342c0148f08544aadb9f5ce
 - path: forms/collectingevent/collectingevent/managed/collection/geology/nhm-mineralogi/nhm-mineralogi-standard.xml
   sha256: sha256:81524108fb93ee975c02506db8e4d93ba555d535cd08941028414b94715cfc22
 - path: forms/collectingevent/collectingeventsub/managed/collection/geology/nhm-mineralogi/nhm-mineralogi-standard.xml
@@ -26,9 +26,9 @@ members:
 - path: forms/locality/locality/managed/collection/geology/nhm-mineralogi/nhm-mineralogi-standard.xml
   sha256: sha256:07f983c8dbe3f25e1693d459d6f99f89a89b73067bebb84a43b026125e6473d1
 - path: forms/determination/determination/managed/collection/geology/nhm-mineralogi/nhm-mineralogi-standard.xml
-  sha256: sha256:a7e5658f3ac644b5eada3345dcdeb198d219372c83d9fc08f27d37973c41446e
+  sha256: sha256:795528caad261584d0b1e8e6f76269dca11ff9ac2117c41abac32aa89f6242d9
 - path: forms/preparation/preparation/managed/collection/geology/nhm-mineralogi/nhm-mineralogi-standard.xml
-  sha256: sha256:8b0d4f2dfc93f88266c901c58ca8ccd77d06ed7b7133dba481f39aa84a921e6a
+  sha256: sha256:d05ad93fa7fc877da9669423e5526009e2cf8a43e92a1d29b3920c865d6f2692
 - path: forms/collectionobjectattribute/mineralattributes/managed/collection/geology/nhm-mineralogi/nhm-mineralogi-standard.xml
   sha256: sha256:372604058277458c97427bf329e965cc61543cc8b7e390143c270a37099b092a
 order:
@@ -55,4 +55,4 @@ support: {}
 knownIssues:
   unresolvedViewdefs: []
 deletions: []
-canonicalSha256: sha256:6b337d880f5b643fc3b95c06b69b6fd710f22d6b6d2b55258d59fd9a971477c4
+canonicalSha256: sha256:908302d3a33893fba7343c592d3abbb2e61986efe1d3c67284ed328604a4fbf8

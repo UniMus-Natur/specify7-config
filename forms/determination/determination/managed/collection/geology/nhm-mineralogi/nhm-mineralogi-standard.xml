@@ -28,14 +28,16 @@
       <rows>
         <row>
           <cell type="label" labelfor="1" />
-          <cell type="field" id="1" name="taxon" uitype="querycbx" initialize="name=Taxon" colspan="9" />
+          <cell type="field" id="1" name="taxon" uitype="querycbx" initialize="name=Taxon" colspan="5" />
+          <cell type="label" label="Qualifier:" labelfor="qual" />
+          <cell type="field" uitype="text" id="qual" name="qualifier" />
           <cell type="field" id="3" name="isCurrent" uitype="checkbox" />
         </row>
         <row>
           <cell type="label" label="Verbatim Name:" labelfor="verbatimName" />
           <cell type="field" uitype="text" id="verbatimName" name="alternateName" colspan="5" />
           <cell type="label" label="Variety:" labelfor="varQ" />
-          <cell type="field" uitype="text" id="varQ" name="varQualifier" colspan="5" />
+          <cell type="field" uitype="text" id="varQ" name="text4" colspan="5" />
         </row>
         <row>
           <cell type="label" label="Mineral Group:" labelfor="mGroup" />

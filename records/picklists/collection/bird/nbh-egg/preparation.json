@@ -1,0 +1,65 @@
+{
+  "apiVersion": "specli/v3",
+  "definition": {
+    "fieldname": null,
+    "filterfieldname": null,
+    "filtervalue": null,
+    "formatter": null,
+    "issystem": true,
+    "name": "Preparation",
+    "readonly": true,
+    "sizelimit": 10,
+    "sorttype": null,
+    "tablename": null,
+    "type": 0
+  },
+  "items": [
+    {
+      "ordinal": null,
+      "title": "Egg",
+      "value": "Egg"
+    },
+    {
+      "ordinal": null,
+      "title": "Feather",
+      "value": "Feather"
+    },
+    {
+      "ordinal": null,
+      "title": "Misc",
+      "value": "Misc"
+    },
+    {
+      "ordinal": null,
+      "title": "Mounted",
+      "value": "Mounted"
+    },
+    {
+      "ordinal": null,
+      "title": "Nest",
+      "value": "Nest"
+    },
+    {
+      "ordinal": null,
+      "title": "Skel",
+      "value": "Skel"
+    },
+    {
+      "ordinal": null,
+      "title": "Skin",
+      "value": "Skin"
+    },
+    {
+      "ordinal": null,
+      "title": "Tissue",
+      "value": "Tissue"
+    }
+  ],
+  "kind": "Picklist",
+  "name": "Preparation",
+  "scope": {
+    "collection": "NBH-egg",
+    "discipline": "bird",
+    "level": "collection"
+  }
+}

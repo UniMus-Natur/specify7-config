@@ -350,7 +350,7 @@
     "namedplace": {
       "desc": "The named place the locality is closest to",
       "format": null,
-      "ishidden": true,
+      "ishidden": false,
       "isrequired": false,
       "isuiformatter": null,
       "name": "Area / State / Fylke",
@@ -394,7 +394,7 @@
     "relationtonamedplace": {
       "desc": "Relation of the locality to the named place",
       "format": null,
-      "ishidden": true,
+      "ishidden": false,
       "isrequired": false,
       "isuiformatter": null,
       "name": "Specific Locality / Mine",
@@ -427,7 +427,7 @@
     "shortname": {
       "desc": "Short Name",
       "format": null,
-      "ishidden": true,
+      "ishidden": false,
       "isrequired": false,
       "isuiformatter": null,
       "name": "District / Kommune",

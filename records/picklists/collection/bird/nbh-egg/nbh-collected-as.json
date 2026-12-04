@@ -1,0 +1,65 @@
+{
+  "apiVersion": "specli/v3",
+  "definition": {
+    "fieldname": null,
+    "filterfieldname": null,
+    "filtervalue": null,
+    "formatter": null,
+    "issystem": false,
+    "name": "NBH Collected as",
+    "readonly": true,
+    "sizelimit": 50,
+    "sorttype": null,
+    "tablename": null,
+    "type": 0
+  },
+  "items": [
+    {
+      "ordinal": 0,
+      "title": "Unhatched egg",
+      "value": "Unhatched egg"
+    },
+    {
+      "ordinal": 1,
+      "title": "Abandoned/failed clutch",
+      "value": "Abandoned/failed clutch"
+    },
+    {
+      "ordinal": 2,
+      "title": "Whole clutch collected",
+      "value": "Whole clutch collected"
+    },
+    {
+      "ordinal": 3,
+      "title": "One egg sampled",
+      "value": "One egg sampled"
+    },
+    {
+      "ordinal": 4,
+      "title": "Two eggs collected",
+      "value": "Two eggs collected"
+    },
+    {
+      "ordinal": 5,
+      "title": "Predated egg",
+      "value": "Predated egg"
+    },
+    {
+      "ordinal": 6,
+      "title": "Hatched eggshell",
+      "value": "Hatched eggshell"
+    },
+    {
+      "ordinal": 7,
+      "title": "Unknown",
+      "value": "Unknown"
+    }
+  ],
+  "kind": "Picklist",
+  "name": "NBH Collected as",
+  "scope": {
+    "collection": "NBH-egg",
+    "discipline": "bird",
+    "level": "collection"
+  }
+}

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<viewset name="NBH-egg standard" i18nresname="views">
+  <views>
+    <view name="EggAttributes" class="edu.ku.brc.specify.datamodel.CollectionObjectAttribute" resourcelabels="false">
+      <desc>Egg/clutch attributes subform within the Collection Object form.</desc>
+      <altviews>
+        <altview name="EggAttributes View" viewdef="EggAttributes" mode="view" />
+        <altview name="EggAttributes Edit" viewdef="EggAttributes" mode="edit" default="true" />
+      </altviews>
+    </view>
+  </views>
+  <viewdefs>
+    <viewdef type="form" name="EggAttributes" class="edu.ku.brc.specify.datamodel.CollectionObjectAttribute" gettable="edu.ku.brc.af.ui.forms.DataGetterForObj" settable="edu.ku.brc.af.ui.forms.DataSetterForObj">
+      <desc>Egg and clutch attributes (NBH-egg).</desc>
+      <columnDef>100px,2px,160px,5px,110px,2px,130px,5px,140px,2px,130px,p:g</columnDef>
+      <columnDef os="lnx">115px,2px,170px,5px,125px,2px,130px,5px,160px,2px,130px,p:g</columnDef>
+      <columnDef os="mac">130px,2px,190px,5px,140px,2px,155px,5px,175px,2px,150px,p:g</columnDef>
+      <columnDef os="exp">p,2px,p:g(2),5px:g,p,2px,p:g(2),5px:g,p,2px,p:g(2)</columnDef>
+      <rowDef auto="true" sep="2px" cell="p" />
+      <rows>
+        <row>
+          <cell type="label" label="Collected as:" labelfor="ca" />
+          <cell type="field" id="ca" name="text2" uitype="combobox" picklist="NBH Collected as" />
+          <cell type="label" label="Nest type:" labelfor="nt" />
+          <cell type="field" id="nt" name="text5" uitype="combobox" picklist="NBH Nest type" colspan="5" />
+        </row>
+        <row>
+          <cell type="label" label="Clutch size:" labelfor="cs" />
+          <cell type="field" id="cs" name="number2" uitype="text" />
+          <cell type="label" label="Clutch size (verbatim):" labelfor="csv" />
+          <cell type="field" id="csv" name="text3" uitype="text" />
+        </row>
+        <row>
+          <cell type="label" label="Eggs left in nest:" labelfor="el" />
+          <cell type="field" id="el" name="number3" uitype="text" />
+          <cell type="label" label="Eggs left in nest (verbatim):" labelfor="elv" />
+          <cell type="field" id="elv" name="text4" uitype="text" />
+        </row>
+      </rows>
+    </viewdef>
+  </viewdefs>
+</viewset>

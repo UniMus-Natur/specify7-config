@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<viewset name="NBH-egg standard" i18nresname="views">
+  <views>
+    <view name="GeoCoordDetail" class="edu.ku.brc.specify.datamodel.GeoCoordDetail">
+      <desc>GeoCoordDetail subform: coordinate uncertainty.</desc>
+      <altviews>
+        <altview name="GeoCoordDetail View" viewdef="GeoCoordDetail" mode="view" />
+        <altview name="GeoCoordDetail Edit" viewdef="GeoCoordDetail" mode="edit" default="true" />
+      </altviews>
+    </view>
+  </views>
+  <viewdefs>
+    <viewdef type="form" name="GeoCoordDetail" class="edu.ku.brc.specify.datamodel.GeoCoordDetail" gettable="edu.ku.brc.af.ui.forms.DataGetterForObj" settable="edu.ku.brc.af.ui.forms.DataSetterForObj">
+      <desc>Coordinate uncertainty (NBH-egg).</desc>
+      <columnDef>100px,2px,160px,5px,110px,2px,160px,p:g</columnDef>
+      <columnDef os="lnx">115px,2px,170px,5px,125px,2px,170px,p:g</columnDef>
+      <columnDef os="mac">130px,2px,190px,5px,140px,2px,190px,p:g</columnDef>
+      <columnDef os="exp">p,2px,p:g(2),5px:g,p,2px,p:g(2)</columnDef>
+      <rowDef auto="true" cell="p" sep="2px" />
+      <rows>
+        <row>
+          <cell type="label" label="Uncertainty (m):" labelfor="mue" />
+          <cell type="field" id="mue" name="maxUncertaintyEst" uitype="text" />
+          <cell type="field" id="mueu" name="maxUncertaintyEstUnit" uitype="text" initialize="visible=false" default="m" />
+        </row>
+      </rows>
+    </viewdef>
+  </viewdefs>
+</viewset>

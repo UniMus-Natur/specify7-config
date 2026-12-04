@@ -6,7 +6,7 @@ metadata:
   source: managed
   remoteName: NHM Paleontologi views
   filename: null
-  description: NHM Paleontologi views updated 2026-12-01T14:17:23.627837+00:00
+  description: NHM Paleontologi views updated 2026-12-02T11:13:23.221693+00:00
   remoteMetadata: null
   level: 0
 scope:
@@ -24,15 +24,15 @@ members:
 - path: forms/collectingevent/collectingeventsub/managed/collection/invertpaleo/nhm-paleontologi/nhm-paleontologi-citations.xml
   sha256: sha256:71b43227e2a8610fbed03e0d374a34efea320c727e813827ae2bc9670e76d022
 - path: forms/determination/determination/managed/collection/invertpaleo/nhm-paleontologi/nhm-paleontologi-citations.xml
-  sha256: sha256:9fa43f74f00dc99ad8639718c88d28cb59cac7db81534385eee0527330194ffb
+  sha256: sha256:6670bcf990ade97c3460c8735cb851319a74662d2e8b6de974f83b9aa036b3d5
 - path: forms/determinationcitation/determinationcitation/managed/collection/invertpaleo/nhm-paleontologi/nhm-paleontologi-citations.xml
   sha256: sha256:adf980aef396701815d8421d5ad288555fb35e31d6b1e6ef9307aa5807af746c
 - path: forms/referencework/referencework/managed/collection/invertpaleo/nhm-paleontologi/nhm-paleontologi-citations.xml
-  sha256: sha256:4c80aaebdca745206aaf28042ddc47ba1a2e802f117808e665af72db430e3af2
+  sha256: sha256:36a7aa2efc63d5d0b400eb9b411ce511cc6bf31b472bb2772688a247e9e8effe
 - path: forms/paleocontext/paleocontext/managed/collection/invertpaleo/nhm-paleontologi/nhm-paleontologi-citations.xml
   sha256: sha256:c486345b5674d9519c29033a8acaf8f15c806096465cd54d064f52fe9758af6d
 - path: forms/locality/locality/managed/collection/invertpaleo/nhm-paleontologi/nhm-paleontologi-citations.xml
-  sha256: sha256:4f687d72d8d722e7a095f764623484170f1390af3776c1316a9abb73a6915c39
+  sha256: sha256:0f15008f226836c6536c76fd42042b59dce53b5ea9554877d1b184fca7c16ad1
 order:
   views:
   - CollectionObject
@@ -59,4 +59,4 @@ support: {}
 knownIssues:
   unresolvedViewdefs: []
 deletions: []
-canonicalSha256: sha256:69b13c07e76751660d2290d6c9c4ccbbfea9bfbe96862513815a88b2b81ef5b5
+canonicalSha256: sha256:653aa6c8fd4baaa9aca0a70f3e276eeb5d22c89d5c65bed000cb7df4caac63f9

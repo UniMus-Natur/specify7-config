@@ -70,7 +70,7 @@
           <cell type="label" labelfor="t5" label="Subgenus (SUB_GEN)" />
           <cell type="field" id="t5" name="text5" label="Subgenus (SUB_GEN)" uitype="text" colspan="3" />
           <cell type="label" labelfor="t6" label="Subspecies (SUB_SPEC)" />
-          <cell type="field" id="t6" name="text6" label="Subspecies (SUB_SPEC)" uitype="text" colspan="5" />
+          <cell type="field" id="t6" name="text6" label="Subspecies (SUB_SPEC)" uitype="text" colspan="3" />
         </row>
         <row>
           <cell type="label" labelfor="12" />

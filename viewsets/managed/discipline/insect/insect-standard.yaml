@@ -21,9 +21,9 @@ members:
 - path: forms/collectingevent/collectingevent/managed/discipline/insect/insect-standard.xml
   sha256: sha256:2033ed6b63865e99e8d261bd3c56d252c267edfe9fd1aaf0123f93f379adcf0a
 - path: forms/collectingevent/collectingeventsub/managed/discipline/insect/insect-standard.xml
-  sha256: sha256:9ae7a2ee3d01cb6ab04c643b2b4912ed2f68bf68b0f760c13755ba56ac55f0f7
+  sha256: sha256:e93a83bf56d5293455db7431ec1644513b9239ec14084a14e8caabe68d75d33e
 - path: forms/collectionobject/collection-object/managed/discipline/insect/insect-standard.xml
-  sha256: sha256:923b81bac0e797634f3dd14a08b127f4e8c801a6346082f76e1c1c2a7345ab25
+  sha256: sha256:3604bde042309c06c1f3cdc6c85ccb8d9ecda052eb01ca4a904c90ded37dd6e0
 - path: forms/collectionobject/collectionobjectsub/managed/discipline/insect/insect-standard.xml
   sha256: sha256:c562fb4fc1857f380d73ae7af5fbc5402421bb00c1032b85c2709a87aaff14b3
 - path: forms/determination/determination/managed/discipline/insect/insect-standard.xml
@@ -33,7 +33,7 @@ members:
 - path: forms/exsiccataitem/exsiccataitem/managed/discipline/insect/insect-standard.xml
   sha256: sha256:4c2c1f39a7398c292ea630c7c827d23e06d7e6322a614260717dfcef8398be6a
 - path: forms/preparation/preparation/managed/discipline/insect/insect-standard.xml
-  sha256: sha256:327a1059ff313372a0689d05787edf501018b906d9aa575098dc1e30b83f3074
+  sha256: sha256:a237dd740ab07c1dccec934e72617fa423b37e3c046d4328d8c57971392ab027
 - path: forms/absoluteage/absoluteage/managed/discipline/insect/insect-standard.xml
   sha256: sha256:afe7bed1161019f97f8ff82967674f1f8c2e53facfee81e2128c7f6df7fb9e9e
 - path: forms/accession/accession/managed/discipline/insect/insect-standard.xml
@@ -982,4 +982,4 @@ knownIssues:
   - CollectionObjectAttachment Table
   - Component Grid
 deletions: []
-canonicalSha256: sha256:09c0917dd28fdb36d8dd96544f34321337176d60624eaf55935a68bb93b90d6b
+canonicalSha256: sha256:c6d100460dcb3e1cfc41f36fb88f51fbd07a1258be6a7d5b1d16149623c39fa0

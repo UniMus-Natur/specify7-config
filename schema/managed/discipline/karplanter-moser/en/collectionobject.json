@@ -898,9 +898,9 @@
       "weblinkname": null
     },
     "text8": {
-      "desc": "MUSIT Adm audit trail (Reg/Corr/Approved/Modified users and dates).",
+      "desc": "Unused. Correction user, approver, and last MUSIT editor are in the migration JSON.",
       "format": null,
-      "ishidden": false,
+      "ishidden": true,
       "isrequired": false,
       "isuiformatter": null,
       "name": "Administrative",

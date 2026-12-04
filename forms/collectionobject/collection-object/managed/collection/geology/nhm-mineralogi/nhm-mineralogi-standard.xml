@@ -74,7 +74,7 @@
         </row>
         <row>
           <cell type="subview" id="attachments" viewname="ObjectAttachment" name="collectionObjectAttachments" colspan="7" initialize="icon=CollectionObjectAttachment" defaulttype="icon" />
-          <cell type="panel" id="116" name="outerPanel" coldef="p,2px,p:g,5px,p:g" rowdef="p,4px,p,4px,p,4px,p,4px,p,4px,p" colspan="5">
+          <cell type="panel" id="116" name="outerPanel" coldef="p,2px,p:g,5px,p:g" rowdef="p,4px,p,4px,p,4px,p,4px,p,4px,p,4px,p" colspan="5">
             <rows>
               <row>
                 <cell type="label" label="Total Items:" initialize="align=right" />
@@ -87,6 +87,10 @@
               <row>
                 <cell type="label" label="Access DB Updated:" labelfor="t1" />
                 <cell type="field" id="t1" name="text1" uitype="text" readonly="true" />
+              </row>
+              <row>
+                <cell type="label" label="Cataloged Date Verbatim:" labelfor="cdv" />
+                <cell type="field" id="cdv" name="catalogedDateVerbatim" uitype="text" readonly="true" />
               </row>
               <row>
                 <cell type="label" labelfor="11" />
